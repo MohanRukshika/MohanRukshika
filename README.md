@@ -2,7 +2,7 @@
 <h1 align="center">Hi 👋, I'm Mohan Rukshika</h1>
 
 <h3 align="center">
-🎓 Computer Science Undergraduate &nbsp;|&nbsp; 💻 Full-Stack Developer &nbsp;|&nbsp; ☁️ DevOps Enthusiast &nbsp;|&nbsp; 🤖 AI/ML Enthusiast
+🎓 Computer Science UG &nbsp;|&nbsp; 💻 Full-Stack Developer &nbsp;|&nbsp; ☁️ DevOps Enthusiast &nbsp;|&nbsp; 🤖 AI/ML Enthusiast
 </h3>
 
 <p align="center">
